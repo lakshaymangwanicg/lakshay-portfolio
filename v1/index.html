@@ -3,12 +3,59 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lakshay Mangwani — aspiring frontend developer and first-year student.">
+    <meta name="theme-color" content="#050505">
     <title>Lakshay Mangwani | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Caveat:wght@600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
-    <h1>Lakshay Mangwani</h1>
-    <p>Portfolio coming soon.</p>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="logo" href="#home" aria-label="Lakshay Mangwani home">LAKSHAY<span>.</span></a>
+            <ul class="nav-links">
+                <!-- These destinations will be enabled when their sections are built. -->
+                <li><a href="#about" aria-disabled="true" tabindex="-1">About</a></li>
+                <li><a href="#skills" aria-disabled="true" tabindex="-1">Skills</a></li>
+                <li><a href="#projects" aria-disabled="true" tabindex="-1">Projects</a></li>
+                <li><a href="#contact" aria-disabled="true" tabindex="-1">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section class="hero" aria-labelledby="hero-name">
+            <div class="hero-meta">
+                <p>FIRST-YEAR STUDENT /<br>SEMESTER 1 COMPLETED</p>
+                <p>PORTFOLIO - 2026</p>
+            </div>
+
+            <div class="hero-stage">
+                <p class="hero-wordmark" aria-hidden="true">PORTFOLIO</p>
+
+                <div class="hero-intro">
+                    <p class="hero-greeting">Hello, I'm</p>
+                    <h1 id="hero-name" class="hero-name">
+                        <span>LAKSHAY</span>
+                        <span>MANGWANI</span>
+                    </h1>
+                    <p class="hero-role">Aspiring Frontend Developer</p>
+                    <p class="hero-tagline">Turning ideas into web experiences through code and design.</p>
+                </div>
+
+                <!-- Replace this placeholder with Lakshay's real portrait in Step 4. -->
+                <figure class="hero-photo" role="img" aria-label="Placeholder for Lakshay Mangwani's photo">
+                    <span aria-hidden="true">your photo here</span>
+                </figure>
+
+                <a class="hero-github" href="https://github.com/lakshaymangwanicg" target="_blank" rel="noopener noreferrer" aria-label="Lakshay Mangwani on GitHub (opens in a new tab)">
+                    GitHub <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </section>
+    </main>
 </body>
 </html>

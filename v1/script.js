@@ -1,1 +1,1 @@
-// Portfolio interactions will be added in V1.
+console.info("Lakshay Portfolio V1: hero loaded.");
